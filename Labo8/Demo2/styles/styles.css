@@ -1,0 +1,38 @@
+header img {
+  display: block; /* img is een inline elen -> converteren naar block*/
+  margin-left: auto;
+  margin-right: auto;
+}
+body {
+  margin: 0;
+  background-color: silver;
+  width: 80%;
+  margin-left: auto;
+  margin-right: auto;
+
+}
+nav {
+  float: left;
+  width: 25%;
+  background-color: white;
+  height: 200px;
+}
+section {
+  float: left;
+  background-color: maroon;
+  width: 100%;
+  height: 200px;
+  padding: 10px;
+  border: 2px solid black;
+  box-sizing: border-box;
+}
+
+footer {
+  background-color: green;
+  clear: both;
+  text-align: center;
+  height: 120px;
+  width: 100%;
+  padding: 10px;
+  box-sizing: border-box;
+}

@@ -25,7 +25,7 @@ a:hover {
   margin: 10px 0;
 }
 a.icon-link {
-  /* Maak ruimte aan de linkerkant voor het icoontje zodat de tekst er niet overheen valt */
+  /* Maaa.k ruimte aan de linkerkant voor het icoontje zodat de tekst er niet overheen valt */
   padding-left: 22px;
 
   /* Het achtergrondicoontje instellen (pas het pad aan als je CSS in een submap staat, bijv. '../icon.png') */
